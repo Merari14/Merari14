@@ -9,7 +9,7 @@ Soy una desarrolladora de software enfocada en el Back-End y la ingeniería de s
 ### Lenguajes
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL]
 
 
 ### Frameworks, Librerías y Conceptos
