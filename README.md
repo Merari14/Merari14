@@ -1,6 +1,6 @@
 # Hola, soy Levi Merari 
 
-### Middle Software Developer 
+###  Software Developer 
 
 Soy una desarrolladora de software enfocada en el Back-End y la ingeniería de software. Me apasiona crear soluciones eficientes utilizando buenas prácticas de arquitectura y diseño.
 
@@ -39,7 +39,6 @@ Soy una desarrolladora de software enfocada en el Back-End y la ingeniería de s
 ## ⚡ Intereses
 
 * Desarrollo Back-End
-* Machine Learning
 * Aprendizaje activo de idiomas
 * Deportes
 
